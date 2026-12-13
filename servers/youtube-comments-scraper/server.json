@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.forgekit-mcp/youtube-comments-scraper",
+  "title": "ForgeKit YouTube Comments & Question Miner MCP",
+  "description": "Scrape YouTube comments, reply threads, and filter viewer questions over MCP ($0.50/1K).",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/forgekit-mcp/mcp-servers",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/forgekit/youtube-comments-question-miner-scraper",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://forgekit--youtube-comments-question-miner-scraper.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token using your Apify API token (free $5/mo tier at console.apify.com)",
+          "value": "Bearer {apify_api_token}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "apify_api_token": {
+              "description": "Your Apify API token from https://console.apify.com/settings/integrations",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
